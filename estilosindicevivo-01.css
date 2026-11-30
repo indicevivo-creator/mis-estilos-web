@@ -369,7 +369,7 @@ transform: rotate(180deg);
 }
 .btn-whatsapp {
   position: fixed;
-  bottom: 20px;
+  bottom: 50px;
   left: 20px;
   width: 60px;
   height: 60px;
